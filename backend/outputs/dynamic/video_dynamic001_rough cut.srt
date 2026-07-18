@@ -1,0 +1,28 @@
+1
+00:00:00,520 --> 00:00:02,080
+Style marne ke liye chal mein 
+
+2
+00:00:02,080 --> 00:00:03,760
+jaldi carr style marne ke liye
+
+3
+00:00:03,760 --> 00:00:08,080
+ tujhe koi problem hai kya nahi
+
+4
+00:00:08,080 --> 00:00:10,640
+ koi problem nahi hai mujhe lagaaye
+
+5
+00:00:10,640 --> 00:00:18,920
+ tha ye number vaala chashme hai
+
+6
+00:00:18,920 --> 00:00:21,720
+ ya style marne ke liye pahana
+
+7
+00:00:21,720 --> 00:00:21,800
+ hai
+
